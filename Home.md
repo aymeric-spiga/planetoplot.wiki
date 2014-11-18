@@ -5,3 +5,5 @@ To get sources with git type
 
 To get sources with SVN type
 > svn co https://github.com/aymeric-spiga/planetoplot/trunk planetoplot
+
+[See tutorial](http://nbviewer.ipython.org/github/aymeric-spiga/planetoplot/blob/master/planetoplot_tutorial.ipynb)
