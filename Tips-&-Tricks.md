@@ -3,7 +3,7 @@
 pp.py diagfired.nc -t 0.9 -z 120 -v ps -B vishires -i u -j v -H 0
 ~~~
 
-* [script] To change the thickness of countours: change the global `ppplot` variable `cline`
+* [script] To change contour line thickness: change global variable `cline`
 ~~~
 ppplot.cline = 0.8 # default is 0.55
 ~~~
